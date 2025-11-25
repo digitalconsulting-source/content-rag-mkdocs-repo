@@ -1,0 +1,5 @@
+site_name: Content RAG with MkDocs Docs
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core

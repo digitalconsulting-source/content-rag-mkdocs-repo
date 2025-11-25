@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "Content RAG with MkDocs"
+  annotations:
+    # github.com/project-slug: digitalconsulting-source/content-rag-mkdocs-repo
+    backstage.io/techdocs-ref: url:https://github.com/digitalconsulting-source/content-rag-mkdocs-repo/tree/main/docs
+  tags:
+    - ai
+    - frontend
+    - react
+spec:
+  type: website
+  lifecycle: experimental
+  owner: "user:default/chandroo"
